@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pour Nelson’s Pub</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', sans-serif; background: #111; color: #f5f5f5; line-height: 1.6; }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1547592166-23ac45744acd') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      padding: 2em;
+    }
+
+    header h1 {
+      font-size: 3em;
+      color: #fff;
+      text-shadow: 2px 2px 8px #000;
+    }
+
+    header p {
+      font-size: 1.3em;
+      margin-top: 0.5em;
+    }
+
+    section {
+      padding: 3em 1em;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .menu, .events, .about {
+      margin-bottom: 3em;
+    }
+
+    h2 {
+      font-size: 2em;
+      color: #ffd700;
+      margin-bottom: 1em;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      padding: 0.5em 0;
+      border-bottom: 1px solid #333;
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 2em;
+    }
+
+    button {
+      padding: 1em 2em;
+      font-size: 1em;
+      background: #ffd700;
+      color: #111;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #e0c100;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2em;
+      background: #222;
+      color: #aaa;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2em; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pour Nelson’s Pub</h1>
+    <p>Where good friends and cold drinks meet</p>
+  </header>
+
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <ul>
+      <li>Craft Beer – $6</li>
+      <li>Whiskey Shots – $5</li>
+      <li>Pub Burger – $10</li>
+      <li>Fish & Chips – $12</li>
+      <li>Loaded Fries – $7</li>
+    </ul>
+  </section>
+
+  <section class="events">
+    <h2>Upcoming Events</h2>
+    <ul>
+      <li>Live Band Fridays – 8PM</li>
+      <li>Trivia Night – Wednesdays at 7PM</li>
+      <li>Happy Hour – Daily 4PM to 6PM</li>
+    </ul>
+  </section>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>
+      Nestled in the heart of the city, Pour Nelson’s Pub is your cozy neighborhood spot for cold drinks, great eats, and even better company. Whether you’re here to unwind after work or celebrate with friends, we’ve got something for everyone.
+    </p>
+  </section>
+
+  <div class="cta">
+    <button onclick="alert('Call us at (555) 123-4567 or visit us at 123 Main St!')">Contact Us</button>
+  </div>
+
+  <footer>
+    &copy; 2025 Pour Nelson’s Pub. All rights reserved.
+  </footer>
+
+</body>
+</html>
